@@ -1,0 +1,20 @@
+  [
+    {
+      "id": 1,
+      "name": "Cappadocia",
+      "country": "Turkey",
+      "description": "Famous for fairy chimneys"
+    },
+    {
+      "id": 2,
+      "name": "Philippines",
+      "country": "Banaue",
+      "description": "More than 7000 islands"
+    },
+    {
+      "id": 3,
+      "name": "Vietnam",
+      "country": "Thailand",
+      "description": "Less touristy destination"
+    }
+  ]
